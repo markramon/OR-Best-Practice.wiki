@@ -1,4 +1,4 @@
-# OneRoster Best Practices and Tips
+
 
 ## General Implementation Best Practices
 
