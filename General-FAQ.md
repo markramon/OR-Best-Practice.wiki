@@ -1,1 +1,1 @@
-List of frequently asked questions and links to resources
+List of frequently asked questions and links to resources, specifically non-technical info.
