@@ -1,7 +1,7 @@
 # OneRoster Wiki
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [OneRoster Primer][primer]
+* [FAQ][faq]
 
 [home]: https://github.com/markramon/OR-Best-Practice/wiki
 [primer]: https://github.com/markramon/OR-Best-Practice/wiki/primer
