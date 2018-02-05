@@ -1,4 +1,4 @@
-# My menu
+# OneRoster Wiki
 * [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
