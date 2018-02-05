@@ -1,1 +1,0 @@
-##Domain & Field Specific Tips
