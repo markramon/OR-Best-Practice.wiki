@@ -1,4 +1,3 @@
-OneRoster Best Practices and FAQ# 
 
 ## OneRoster Primer
 Implementing OneRoster 1.1 from a technical perspective is quite straightforward.  Although this primer is focused towards technical administrators, it focuses on ideas that are not very technical in nature. This primer’s purpose is to ease adoption of the standard across the industry by helping technical administrators implement all aspects of OneRoster 1.1 as quickly as possible.
