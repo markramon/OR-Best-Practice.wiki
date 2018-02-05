@@ -5,10 +5,10 @@
 ## Best Practices & Tips
 * [FAQ][faq]
 * [General Implementation Best Practices][general]
-* [Domain & Field Specific Tips][tips
-]
+* [Domain & Field Specific Tips][tips]
+
 [home]: https://github.com/markramon/OR-Best-Practice/wiki
 [primer]: https://github.com/markramon/OR-Best-Practice/wiki/primer
 [faq]: https://github.com/markramon/OR-Best-Practice/wiki/faq
-[general]: https://github.com/markramon/OR-Best-Practice/wiki/faq
-[tips]: https://github.com/markramon/OR-Best-Practice/wiki/faq
+[general]: https://github.com/markramon/OR-Best-Practice/wiki/general-implementation-best-practices
+[tips]: https://github.com/markramon/OR-Best-Practice/wiki/domain-and-field-specific-tips
