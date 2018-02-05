@@ -3,6 +3,6 @@
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/markramon/OR-Best-Practice/wiki
+[primer]: https://github.com/markramon/OR-Best-Practice/wiki/primer
+[faq]: https://github.com/markramon/OR-Best-Practice/wiki/faq
