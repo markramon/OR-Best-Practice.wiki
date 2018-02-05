@@ -3,7 +3,7 @@
 * [OneRoster Primer][primer]
 * [FAQ][faq]
 ## Best Practices & Tips
-* [FAQ][tech-faq]
+* [Technical FAQ][tech-faq]
 * [General Implementation Best Practices][general]
 * [Domain & Field Specific Tips][tips]
 
