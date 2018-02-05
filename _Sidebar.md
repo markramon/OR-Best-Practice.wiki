@@ -7,7 +7,7 @@
 * [General Implementation Best Practices][general]
 * [Domain & Field Specific Tips][tips]
 
-[orhome]: https://github.com/markramon/OR-Best-Practice/wiki
+[home]: https://github.com/markramon/OR-Best-Practice/wiki
 [primer]: https://github.com/markramon/OR-Best-Practice/wiki/primer
 [faq]: https://github.com/markramon/OR-Best-Practice/wiki/faq
 [tech-faq]: https://github.com/markramon/OR-Best-Practice/wiki/technical-faq
