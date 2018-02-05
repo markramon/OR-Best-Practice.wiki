@@ -1,5 +1,5 @@
 # OneRoster Wiki
-* [OneRoster Home][orhome]
+* [OneRoster Home][home]
 * [Primer][primer]
 * [FAQ][faq]
 ## Best Practices & Tips
