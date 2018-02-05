@@ -9,7 +9,7 @@
 
 [home]: https://github.com/markramon/OR-Best-Practice/wiki
 [primer]: https://github.com/markramon/OR-Best-Practice/wiki/primer
-[genfaq]: https://github.com/markramon/OR-Best-Practice/wiki/faq
+[genfaq]: https://github.com/markramon/OR-Best-Practice/wiki/general-faq
 [tech-faq]: https://github.com/markramon/OR-Best-Practice/wiki/technical-faq
 [general]: https://github.com/markramon/OR-Best-Practice/wiki/general-implementation-best-practices
 [tips]: https://github.com/markramon/OR-Best-Practice/wiki/domain-&-field-specific-tips
