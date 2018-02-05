@@ -1,13 +1,13 @@
 # OneRoster Wiki
-* [Home][home]
-* [OneRoster Primer][primer]
+* [OneRoster Home][orhome]
+* [Primer][primer]
 * [FAQ][faq]
 ## Best Practices & Tips
 * [Technical FAQ][tech-faq]
 * [General Implementation Best Practices][general]
 * [Domain & Field Specific Tips][tips]
 
-[home]: https://github.com/markramon/OR-Best-Practice/wiki
+[orhome]: https://github.com/markramon/OR-Best-Practice/wiki
 [primer]: https://github.com/markramon/OR-Best-Practice/wiki/primer
 [faq]: https://github.com/markramon/OR-Best-Practice/wiki/faq
 [tech-faq]: https://github.com/markramon/OR-Best-Practice/wiki/technical-faq
