@@ -2,17 +2,12 @@
 | File  | Field |  Issue  |   Rationale   |
 | ------------- | ------------- | -------  | ---------- |
 | users.csv  | grades   | The Student Grade Level should be included, despite the fact that in v. 1.1 it is listed as optional   |  Many publishers require this, especially in order to auto-provision content.   |
+| orgs.csv  | Identifier  | **US Schools Only** Include each school’s NCES ID found at https://nces.ed.gov/datatools/ |  This assigns a unique ID for each school in your district, which is unique across the country.  Eventually, publishers can use this ID instead of publisher-assigned identifiers in their disparate systems   |
+| courses.csv  | SourceId  |  This identifier should list each course taught one time only.  For example, Algebra I should only appear once in this file.     |   It is best to use an identifier that is a state course number or District course number, that does not vary school to school.  It should be without qualifiers.  This makes the assignment of resources very simple.  Listing each class as a separate course is confusing and generates unnecessary data and effort.  |
+| courses.csv  | OrgSourceId  |   If the same course with the same standards are taught across the district, set the OrgId to the district  |  Rather than the same course showing up for each org unit, this allows that the same course is taught system-wide   |
+|  classes.csv    |   SourceId      |  Each class must have a unique id, but must NOT contain data that includes room number, grade level, teacher number, or any other variable subject to change that will change the sourceid      |  For example: If the sourceid contains a teacher identifier, and the teacher changes, moves, transfers, quits, or whatever, the classid changes, and all data is lost, and the class is recreated.  No part of the sourceid should contain a variable subject to change.  In secondary schools, creating a sourceid containing a grade level will generate multiple classes in a multi-grade environment .  For example, Geometry may contain 9th, 10th, and 11th graders. Including the grade level in the sourceid will generate 3 separate classes.        |
+|    users.csv         |   username      |  Username should match Active Directory user name if you are authenticating via AD or ADFS. If using Google then username should match google username    |   That field connects the user’s username for an sso environment to the rostering environment. **This can be problematic when some systems require a username unique in their system**       |
+|     manifest.csv  |   All fields   |  If you open the file in Excel vs. CSV or TXT, leading zeroes are dropped, and the manifest version which must be set to 1.0 is converted to 1  |  This “blows up” the entire file     |
+|  All csv    |   status      |    Only used for Delta     |   Must be set to blank for bulk upload       |
+|  All csv    |  Date last modified    |  Only used for Delta       |  Must be set to blank for bulk upload    |
 
-| orgs.csv  | Identifier  | **US Schools Only** Include each school’s NCES ID found at https://nces.ed.gov/datatools/
-    |  This assigns a unique ID for each school in your district, which is unique across the country.  Eventually, publishers can use this ID instead of publisher-assigned identifiers in their disparate systems   |
-
-| courses.csv  | SourceId  |     |     |
-| courses.csv  | OrgSourceId  |     |     |
-|  classes.csv    |   SourceId      |         |          |
-|             |         |         |          |
-|             |         |         |          |
-|             |         |         |          |
-|             |         |         |          |
-|             |         |         |          |
-|             |         |         |          |
-|             |         |         |          |
