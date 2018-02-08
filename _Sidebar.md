@@ -12,4 +12,4 @@
 [genfaq]: https://github.com/markramon/OR-Best-Practice/wiki/general-faq
 [tech-faq]: https://github.com/markramon/OR-Best-Practice/wiki/technical-faq
 [general]: https://github.com/markramon/OR-Best-Practice/wiki/implementation-best-practices
-[tips]: https://github.com/markramon/OR-Best-Practice/wiki/domain-&-field-specific-tips
+[tips]: https://github.com/markramon/OR-Best-Practice/wiki/file-&-field-specific-tips
